@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3 uid="uid://boeppqkh8biy0"]
+
+[ext_resource type="Script" uid="uid://2xmc4kc2tixh" path="res://enemy.gd" id="1_qi2p4"]
+[ext_resource type="Texture2D" uid="uid://bg3l21p6spyis" path="res://plane2_2.png" id="2_qi2p4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iifgy"]
+size = Vector2(62, 59)
+
+[node name="Enemy 1" type="CharacterBody2D"]
+position = Vector2(3, 2)
+script = ExtResource("1_qi2p4")
+
+[node name="enemy 1 sprite" type="Sprite2D" parent="."]
+position = Vector2(693, 197)
+scale = Vector2(2.47916, 2.5)
+texture = ExtResource("2_qi2p4")
+
+[node name="CollisionShape2D e1" type="CollisionShape2D" parent="."]
+position = Vector2(693, 194)
+shape = SubResource("RectangleShape2D_iifgy")
+
+[node name="Enemy F" type="RigidBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy F"]
+
+[node name="Sprite2D" type="Sprite2D" parent="Enemy F"]
+physics_interpolation_mode = 1
+position = Vector2(-267, -41)
+rotation = 0.0174533
+scale = Vector2(0.8, 0.670068)
+skew = -0.0436332
